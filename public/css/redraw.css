@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(75, 44, 7);
+}
+h2{
+    background-color: rgb(255, 174, 0);
+    text-align: center;
+}
+.inputcontainer{
+    margin: auto;
+    width: fit-content;
+    font-size: 2.5em;
+}
+input{
+    font-size: 1.1em;
+    margin-bottom: 50px;
+    border: none;
+    background: transparent;
+    display: block;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+}
+label{
+    display: block;
+    text-align: justify;
+}
+select{
+    background: transparent;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    text-transform: uppercase;
+    font-size: 1.0em;
+    width: 100%;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+}
+option{
+    background-color: gold;
+    text-transform: uppercase;
+}
+.balance-div{
+    font-size: 1.5em;
+    margin: auto;
+    background-color: transparent;
+    margin: 20px;
+    padding: 10px;
+    width: fit-content;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+}
+.balance{
+    padding: 10px;
+    color: goldenrod;
+    background-color: black;
+    font-size: 2.1em;
+}
+.redraw{
+    display: block;
+    font-size: 1em;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    margin:auto;
+    border:solid 2px rgb(255, 174, 0);
+    background: transparent;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+    transition: 0.3s ease;
+}
+button:hover{
+    background-color: rgb(255, 174, 0);
+    color: rgb(75, 44, 7);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.others{
+    margin-bottom: 50px;
+    text-align: justify;
+    margin: auto;
+}
+button{
+    display: block;
+    font-size: 1.5em;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+    text-transform: capitalize;
+    margin:auto;
+    height: 25%;
+    margin-top: 20px;
+    width: 50%;
+    border:solid 2px rgb(255, 174, 0);
+    background: transparent;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+    transition: 0.3s ease;
+}

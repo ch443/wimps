@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="Viewport" content="width=device-width,initial-scale=1">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/redraw.css">
+</head>
+<body>
+    <header>
+        <h2>
+            get your money out now 
+        </h2>
+    </header>
+    <main>
+        <div class="balance-div">
+            💵<span class="balance">$0.00</span>
+        </div>
+        <div class="inputcontainer">
+       <form id="redrawForm">
+    <div class="input-group">
+        <label>Amount (USD):</label>
+        <input type="number" id="amount" placeholder="Min $20.00" step="0.01" required>
+    </div>
+
+    <div class="input-group">
+        <label>MoMo Number:</label>
+        <input type="text" id="phone" placeholder="05XXXXXXXX" required>
+    </div>
+
+    <div class="input-group">
+        <label>Network:</label>
+        <select id="method">
+            <option value="MTN">MTN MoMo</option>
+            <option value="Telecel">Telecel Cash</option>
+            <option value="AT">AT Money</option>
+        </select>
+    </div>
+
+    <button type="submit">Request Withdrawal</button>
+</form>
+        </div>
+        <div class="others">
+            <h2>other ways</h2>
+            <button onclick="alert('coming soon!')">binance₿</button>
+            <button onclick="alert('coming soon!')">bank🏦</button>
+            <button onclick="alert('coming soon!')">cridet card💳 </button>
+        </div>
+
+    </main>
+    <script src="/js/redraw.js"></script>
+    <script src="/js/auth.js"></script>
+</body>
+</html>

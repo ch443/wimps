@@ -1,0 +1,117 @@
+body{
+    height: 100vh;
+    background-color: #357c81;
+    font-family: Arial, Helvetica, sans-serif;
+}
+span{
+  background-color: #221d04;
+  color: aliceblue;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  
+}
+p{
+  text-transform: lowercase;
+  font-size: 19px;
+}
+h2{
+  text-align: center;
+  text-transform: capitalize;
+}
+.formcontainner{
+    flex-direction: column;
+    border-radius: 19px;
+    border: none;
+    text-transform: capitalize;
+    padding: 20px;
+    margin: auto;
+    width: fit-content;
+    box-shadow: 0 4px 18px rgb(14, 241, 241, 0.50);
+    font-size: 1.5em;
+}
+input{
+    width: fit-content;
+    transition: 0.5s ease;
+    display: block;
+    margin: 10px;
+    box-shadow: 0 4px 18px rgba(10, 17, 17, 0.952);
+    padding: 10px;
+    border:none;
+    border-radius: 15px;
+    font-size: 1.1em;
+}
+ nav { 
+      position: inherit;
+      top: 18px;
+      display: inline-block;
+      gap: 12px;
+      z-index: 15;
+    }
+    nav button {
+      background: transparent;
+      border: none;
+      color: #ffd700;
+      padding: 5px 14px;
+      font-size: 1em;
+      border-radius: 6px;
+      font-weight: 400;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+      user-select: none;
+    }
+    nav button:hover,
+    nav button.active {
+    box-shadow: 0 4px 18px rgb(14, 241, 241, 0.50);
+    background: #93f8f8;
+    color: #0bc6d3;
+    }
+    section {
+      display: none;
+      animation: fadeIn 0.5s ease forwards;
+    }
+    section.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(15px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+.loginbtn{
+    transition: 0.5s ;
+    margin-top: 5px;
+    font-size: 30px;
+    border-radius: 7.5px;
+    background-color: #0bc6d3;
+    border: solid 2px rgb(42, 241, 212);
+    box-shadow: 0 4px 18px rgb(14, 241, 241, 0.50);
+    color: #04666d;
+
+}
+.loginbtn:hover{
+    transition: 0.5s ;
+    background-color: transparent;
+    color: #0bc6d3;
+    cursor: pointer;
+}
+.singupbtn{
+    transition: 0.5s ;
+    margin: 10px;
+    margin-left: 35%;
+    font-size: 30px;
+    border-radius: 7.5px;
+    background-color: #0bc6d3;
+    border: none;
+    box-shadow: 0 4px 18px rgb(14, 241, 241, 0.50);
+    color: #04666d;
+
+}
+.singupbtn:hover{
+    transition: 0.5s ;
+    background-color: transparent;
+    color: #0bc6d3;
+    cursor: pointer;
+}
+input:hover{
+    transition: 0.5s ease;
+    box-shadow: 0px 4px 18px rgb(11, 198, 211 , 0.9) ;
+}

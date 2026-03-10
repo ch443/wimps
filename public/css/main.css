@@ -1,0 +1,81 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+    background-color: rgb(75, 44, 7);
+}
+h3{
+    background-color: rgb(255, 174, 0);
+    text-align: center;
+}
+.earn, .redraw{
+    text-transform: capitalize;
+    font-size: 1em;
+    padding: 10px;
+    background-color: goldenrod;
+    border: none;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+    transition: 0.3s ease-in-out;
+}
+.earn:hover, .redraw:hover{
+    background-color: black;
+    color: goldenrod;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.earn:active, .redraw:active{
+    opacity: 0.1;
+    background-color: aliceblue;
+    color: goldenrod;
+}
+.earn{
+    border-radius: 50px 0px 0px 50px;
+}
+.redraw{
+    border-radius: 0px 50px 50px 0px;
+}
+.downsec{
+    text-align: center;
+    font-size: 5.2em;
+    border: solid 2px rgb(255, 174, 0);
+    margin: auto;
+    padding: 50px;
+    width: fit-content;
+    margin-top: 50px;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+    height: fit-content;
+}
+h1{
+    font-size: 2.5em;
+    background-color: black;
+    color: gold;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0 ,0.9);
+}
+.balance{
+    border-radius: 0px 40px 0px 40px;
+    padding: 11px;
+    background-color: goldenrod;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0 ,0.9);
+}
+.balance_div{
+    text-transform: capitalize;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+    font-size: 1.5em;
+    margin-top: 20px;
+    display: inline-block;
+    width: fit-content;
+    background-color: black;
+}
+h2{
+    color: gold;
+}
+span{
+    color: black;
+}

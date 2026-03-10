@@ -1,0 +1,132 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    text-align: center;
+    background-color: rgb(75, 44, 7);
+}
+.title{
+    display: flex;
+    top: 0;
+    position: fixed;
+    right: 0;
+    left: 5%;
+    text-align: center;
+    width: 100%;
+    font-size: 2.5em;
+    background-color: black;
+    color: gold;
+    margin-bottom: 20px;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0 ,0.9);
+}
+.redraw{
+    text-transform: capitalize;
+    font-size: 1.5em;
+    padding: 10px;
+    background-color: goldenrod;
+    border: none;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0);
+    transition: 0.3s ease-in-out;
+}
+.redraw:hover{
+    background-color: black;
+    color: goldenrod;
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+.redraw:active{
+    opacity: 0.1;
+    background-color: aliceblue;
+    color: goldenrod;
+}
+.redraw{
+    border-radius: 0px 50px 50px 0px;
+}
+
+
+
+.balance{
+    border-radius: 0px 40px 0px 40px;
+    padding: 9px;
+    background-color: goldenrod;
+    box-shadow: 0px 4px 18px rgb(255, 174, 0 ,0.9);
+}
+.balance_div{
+    text-transform: capitalize;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0px 4px 18px rgb(15, 11, 2);
+    font-size: 1.5em;
+    margin-top: 20px;
+    margin-left: 5px;
+    width: fit-content;
+    background-color: black;
+}
+h2{
+    color: gold;
+}
+span{
+    color: black;
+}
+button{
+    position: relative;
+    margin-top: 20px;
+    border: none;
+    margin: auto;
+    font-size: 1.5em;
+    background-color: goldenrod;
+    color: black;
+    padding: 5px;
+}
+.for-grid{
+    margin-top: 5%;
+    content: 10%;
+    padding-top: 20%;
+    display: grid;
+    border: none;
+    row-gap: 2%;
+    column-gap: 20px;
+    margin-left: 20%;
+    grid-template-columns: 1fr 1fr;
+}
+
+video{
+    
+    width: 400px;
+}
+.sider{
+    position: fixed;
+    bottom: 0;
+    top: 0%;
+    background-color: goldenrod;
+    padding-right:1%;
+}
+div{
+    width: fit-content;
+    border: solid 2px goldenrod;
+}
+/* The container around the video */
+.video-container {
+    position: relative;
+    display: inline-block;
+    margin: 10px;
+}
+
+.video-container.locked video {
+    filter: grayscale(1) blur(3px);
+    opacity: 0.4;
+    pointer-events: none; /* Prevents clicking play */
+}
+
+.video-container.locked::after {
+    content: '🔒';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 60px;
+    z-index: 10;
+    cursor: pointer;
+}
